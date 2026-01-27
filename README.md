@@ -58,7 +58,7 @@ Principais comandos para iniciar o projeto:
 - Clonar repositório do projeto
 
 ```
-git clone https://github.com/dartres/API-TaskTea.git
+git clone https://github.com/iCrowleySHR/API-TaskTea.git
 ```
 
 - Mudar para pasta do projeto
