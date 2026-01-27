@@ -5,8 +5,6 @@ Este projeto consiste numa __API-RESTFULL__ criada com o __framework Laravel__ p
 
 #laravel #php8 #poo
 
-- __Link para acesso:__ https://taskteaapi.com/api/v1
-
 ## Associação
 Esse projeto é uma api seguida de um __aplicativo Android__ designado para gerenciar o __front-end__ da aplicação.
 - __Respositório do APP:__ https://github.com/GustavoSachetto/App-TaskTea
